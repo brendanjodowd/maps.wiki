@@ -26,5 +26,5 @@ Lessons learned
 - EDs do not nest within LEAs
 
 Questions arising
-- Do LEAs, Small Areas and EDs nest within admin counties?
+- Do LEAs, Small Areas and EDs nest within admin counties? - Answer: LEAs nest within admin counties.
 - Are LAUs (local authority units, f.k.a. NUTS4) the same as admin counties?
