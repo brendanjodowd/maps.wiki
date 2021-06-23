@@ -10,7 +10,7 @@ Fundamental features
 
 - easy to use format like CSV
 - code uploaded showing how source shapefiles were manipulated.
-- region names compatible with CSO/Pobal HP
+- region names compatible with CSO/Pobal HP :heavy_check_mark: (done for LEAs)
 - Northern Ireland outline :heavy_check_mark:
 - compatible projections
 
