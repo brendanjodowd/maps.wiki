@@ -2,8 +2,9 @@ Maps I would like to have:
 
 - counties :heavy_check_mark:
 - Local Electoral Areas (2015 & 2019) 	:heavy_check_mark:
-- administrative areas
+- administrative areas :heavy_check_mark:
 - NUTS2 regions, NUTS3 regions :heavy_check_mark:
+- Electoral Divisions
 - small areas
 
 Fundamental features
